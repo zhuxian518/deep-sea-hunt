@@ -1,8 +1,32 @@
+<div align="center">
+
+<img src="docs/branding/深海较量-正式图标.png" width="140" alt="深海较量正式图标">
+
 # 深海较量 · Deep Sea Hunt
 
-<p align="center"><img src="docs/branding/深海较量-正式图标.png" width="140" alt="深海较量正式图标"></p>
-<p align="center"><strong>驾驶舰船投下水雷，对抗敌方潜艇</strong><br>经典炸潜艇玩法 · 原创离线 Canvas H5 · 小红书小工具</p>
-<p align="center"><a href="#快速开始">快速开始</a> · <a href="CHANGELOG.md">更新日志</a> · <a href="CONTRIBUTING.md">开发指南</a> · <a href="docs/release/v1.0.0.md">1.0.0 发布记录</a></p>
+**驾驶舰船投下水雷，对抗敌方潜艇**
+
+经典炸潜艇玩法 · 原创离线 Canvas H5 · 小红书小工具
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-185FA5)](https://github.com/zhuxian518/deep-sea-hunt/releases/tag/v1.0.0)
+[![License](https://img.shields.io/badge/license-Unlicensed-lightgrey)](#维护与授权)
+[![小红书小工具](https://img.shields.io/badge/小红书小工具-官方审核通过-E0395B)]
+
+[快速开始](#快速开始) · [游戏画面](#游戏画面) · [1.0.0 有什么](#100-有什么) · [验证与发布文件](#验证与发布文件) · [文档导航](#文档导航)
+
+</div>
+
+## 目录
+
+- [当前版本](#当前版本)
+- [游戏画面](#游戏画面)
+- [1.0.0 有什么](#100-有什么)
+- [快速开始](#快速开始)
+- [验证与发布文件](#验证与发布文件)
+- [工程结构](#工程结构)
+- [文档导航](#文档导航)
+- [维护与授权](#维护与授权)
+- [License](#license)
 
 ## 当前版本
 
@@ -12,7 +36,11 @@
 
 ## 游戏画面
 
-<p align="center"><img src="docs/previews/promo-02-combat.png" width="260" alt="后期战斗演示"> <img src="docs/previews/promo-03-chain.png" width="260" alt="连锁爆炸演示"></p>
+<p align="center">
+  <img src="docs/previews/promo-02-combat.png" width="260" alt="后期战斗演示">
+  <img src="docs/previews/promo-03-chain.png" width="260" alt="连锁爆炸演示">
+  <img src="docs/previews/desktop-home.png" width="260" alt="电脑端主界面">
+</p>
 <p align="center"><em>本作实际渲染画面；战斗组合、连爆场景和示例分数为演示。</em></p>
 
 ## 1.0.0 有什么
@@ -56,6 +84,10 @@ npm run dev
 运行 `npm run preview:lan`，手机与电脑连接同一局域网，访问 `http://电脑的局域网IP:4174`；电脑和服务需保持运行。该命令生成正式构建，去掉诊断入口。仅本机预览可运行 `npm run build`，再打开 `dist/index.html`。
 
 两种预览服务共享 `dist/`，不要一边跑开发构建一边验收正式包。完成调试后重新生成正式构建。
+
+### 下载即玩
+
+正式游戏包在 [GitHub Releases v1.0.0](https://github.com/zhuxian518/deep-sea-hunt/releases/tag/v1.0.0)，下载 `深海较量-v1.0.0.zip` 解压后打开 `index.html`。
 
 ## 验证与发布文件
 
@@ -122,3 +154,7 @@ docs/           设计、实施记录、测试、素材和发布文档
 [zhuxian518/deep-sea-hunt](https://github.com/zhuxian518/deep-sea-hunt) 当前为公开仓库，未授予开源许可；公开可见不等于可自由复制分发或商业复用。游戏画面、音乐、音效由本项目绘制或合成，未使用原作图片、音乐或代码；正式图标的生成来源见[品牌素材说明](docs/branding/README.md)。开发依赖及随附 Skill 遵循各自许可声明。
 
 `main` 用于稳定集成，后续修改使用 `codex/` 功能分支。`v1.0.0` 固定，不随以后提交移动。GitHub Actions 配置以[模板](docs/release/validate-workflow.example.yml)保存，尚未启用，不显示虚假的CI通过徽章。
+
+## License
+
+未授予开源许可。公开可见不等于可自由复制分发或商业复用，详见[维护与授权](#维护与授权)。
